@@ -1,0 +1,161 @@
+body{
+    background-color: rgb(244, 223, 198);
+}
+
+
+
+
+
+header{
+    display: flex;
+    padding: 35px;
+    background-color: rgb(201, 117, 8);
+}
+
+h1{
+    text-align: center;
+}
+
+.navbar{
+    margin: 0px 0px 0px 200px;
+}
+.subintro{
+   padding: 50px 0px 0px 20px;
+
+}
+
+.image{
+    border: 2px solid black;
+    max-width: 150px;
+    margin: 0px 0px 0px 0px;
+}
+
+.about{
+    text-align: center;
+}
+
+.aboutme{
+    padding: 15px;
+}
+
+.skill{
+    text-align: center;
+    padding: 15px;
+}
+
+.list{
+    text-align: center;
+    padding: 15px;
+    margin: 5px 50px;
+    list-style: none;
+    border: solid #070808;
+    display: grid;
+    font-weight: bold;
+    justify-content: center;
+    grid-template-columns: 1fr;
+}
+
+footer{
+    padding: 10px;
+    text-align: center;
+}
+
+
+.images{
+    max-width: 240px;
+    border: 2px solid black;
+
+}
+
+.parent{
+    border: 2px solid black;
+}
+
+
+
+
+
+@media (min-width: 576px) {
+        .list{
+            padding: 15px;
+            margin: 5px 50px;
+            list-style: none;
+            border: solid #090b0b;
+            display: grid;
+            font-weight: bold;
+            justify-content: center;
+            grid-template-columns: 1fr ;
+    }
+}
+
+@media (max-width: 576px) {
+    .parent{
+        margin: 5px;
+}
+}
+
+@media (min-width: 768px) {
+    .list{
+            padding: 15px;
+            margin: 5px 50px;
+            list-style: none;
+            border: solid #090b0b;
+            display: grid;
+            font-weight: bold;
+            justify-content: center;
+            grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 992px) {
+    .list{
+            padding: 15px;
+            margin: 5px 50px;
+            list-style: none;
+            border: solid #090b0b;
+            display: grid;
+            font-weight: bold;
+            justify-content: center;
+            grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1200px) {
+    .list{
+            padding: 15px;
+            margin: 5px 50px;
+            list-style: none;
+            border: solid #090b0b;
+            display: grid;
+            font-weight: bold;
+            justify-content: center;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1400px) {
+    .list{
+            padding: 15px;
+            margin: 5px 50px;
+            list-style: none;
+            border: solid #090b0b;
+            display: grid;
+            font-weight: bold;
+            justify-content: center;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+
+
+
+form{
+    padding: 25px;
+    border: 2px solid black;
+}
+
+
+
+
+
+
+ 
